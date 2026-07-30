@@ -42,4 +42,3 @@ if st.button("Convert"):
         st.audio(audio_bytes, format="audio/mp3")
     else:
         st.warning("Write your text first")
-
